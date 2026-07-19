@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
+import { v4 as uuidv4 } from "uuid";
 import type { ClientMessage, ServerMessage } from "../shared/protocol";
 import type { Direction, GameState, PlayerSummary, RoomState } from "../shared/types";
 import "./styles.css";
@@ -371,7 +372,7 @@ function createWsUrl(): string {
 
 function loadIdentity(): LocalIdentity {
   const fallback = {
-    playerId: crypto.randomUUID(),
+    playerId: uuidv4(),
     nickname: `游客${Math.floor(1000 + Math.random() * 9000)}`,
     roomId: null
   };
