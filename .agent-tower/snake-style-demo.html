@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>多人贪吃蛇手机端高保真预览</title>
+    <link rel="stylesheet" href="./snake-style-demo.css" />
+  </head>
+  <body>
+    <main class="preview-page">
+      <section class="hero-copy" aria-labelledby="page-title">
+        <p class="eyebrow">高保真设计图阶段 · 手机端最终方案预览</p>
+        <h1 id="page-title">清爽竞技风 · 全屏棋盘方案</h1>
+        <p>
+          手机壳内展示完整游戏屏幕。棋盘占满屏幕，时间、分数、排名入口、复活提示和虚拟轮盘全部以半透明浮层叠在棋盘上。
+        </p>
+      </section>
+
+      <section class="phone-showcase" aria-label="手机端游戏界面预览">
+        <div class="phone-shell">
+          <div class="phone-bezel">
+            <div class="phone-speaker"></div>
+            <div class="phone-screen">
+              <div class="board-grid"></div>
+
+              <div class="hud hud-top">
+                <span class="hud-pill">04:12</span>
+                <span class="score-pill">21 分</span>
+                <button class="rank-fab">排名</button>
+              </div>
+
+              <div class="status-toast">复活中 3s</div>
+              <div class="room-chip">房间 839201 · 在线 6</div>
+
+              <div class="snake snake-main segment-a"></div>
+              <div class="snake snake-main segment-b"></div>
+              <div class="snake snake-other segment-c"></div>
+              <div class="snake snake-other segment-d"></div>
+
+              <span class="food food-normal one"></span>
+              <span class="food food-normal two"></span>
+              <span class="food food-drop one"></span>
+              <span class="food food-drop two"></span>
+              <span class="food food-drop three"></span>
+
+              <aside class="mini-rank">
+                <strong>排名</strong>
+                <ol>
+                  <li><span>游客5821</span><b>28</b></li>
+                  <li><span>游客1234</span><b>21</b></li>
+                  <li><span>游客9042</span><b>19</b></li>
+                </ol>
+              </aside>
+
+              <div class="joystick" aria-label="半透明虚拟轮盘">
+                <span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="design-notes">
+          <h2>本版确认点</h2>
+          <ul>
+            <li>不再展示三风格对比，当前只展示清爽竞技风。</li>
+            <li>手机屏幕内没有白色头部工具条。</li>
+            <li>棋盘铺满整个游戏屏幕，其他 UI 都作为浮层存在。</li>
+            <li>虚拟轮盘半透明叠在棋盘上，不独立占布局空间。</li>
+          </ul>
+        </aside>
+      </section>
+    </main>
+  </body>
+</html>

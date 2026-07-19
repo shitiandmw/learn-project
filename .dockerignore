@@ -1,0 +1,10 @@
+.git
+.gitignore
+.agent-tower
+dist
+node_modules
+npm-debug.log*
+coverage
+tests
+*.md
+.DS_Store
